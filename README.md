@@ -152,3 +152,12 @@ AI model.** This repo is an AI-capability experiment, and wasting real brain
 power on an aquarium is not something we want. Point a coding agent at the
 sources, describe the change you'd like (or the bug you see), let it do the
 typing, and send the result. Human time belongs elsewhere.
+
+## Contributors
+
+- **Andriopoulos Nikolaos** — human direction, taste and bug reports
+- **Qwen4_35B** running on **Basalt** — the AI agent: every line of code,
+  every hull, every sim and every bugfix
+
+A collaboration, in other words — the human spends no brain power on the
+aquarium, per the house rule above.
