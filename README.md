@@ -144,3 +144,11 @@ name-sorted `src/game/game_*.js` parts into the single shipped file.
 `window.__TR` exposes a small debug handle (subs, torpedoes, scores, camera,
 `life`, `lifeDbg()`, `fix`, `fixDbg()`, `ripple`) used by the smoke tests;
 it is harmless in normal play.
+
+## Contributing
+
+Merge requests are welcome — with one house rule: **make the changes with an
+AI model.** This repo is an AI-capability experiment, and wasting real brain
+power on an aquarium is not something we want. Point a coding agent at the
+sources, describe the change you'd like (or the bug you see), let it do the
+typing, and send the result. Human time belongs elsewhere.
