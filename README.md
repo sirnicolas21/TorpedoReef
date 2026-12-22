@@ -159,4 +159,4 @@ typing, and send the result. Human time belongs elsewhere.
   - with **Qwen4_35B** running on **Basalt** doing the typing: every line
     of code, every hull, every sim and every bugfix
 
-Hell.... even this README was vibe coded.
+Hell.... even this README was vibe coded and i did not bother to read it
