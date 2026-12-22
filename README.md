@@ -156,8 +156,7 @@ typing, and send the result. Human time belongs elsewhere.
 ## Contributors
 
 - **Andriopoulos Nikolaos** — human direction, taste and bug reports
-- **Qwen4_35B** running on **Basalt** — the AI agent: every line of code,
-  every hull, every sim and every bugfix
+  - with **Qwen4_35B** running on **Basalt** doing the typing: every line
+    of code, every hull, every sim and every bugfix
 
-A collaboration, in other words — the human spends no brain power on the
-aquarium, per the house rule above.
+Hell.... even this README was vibe coded.
