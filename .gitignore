@@ -1,0 +1,11 @@
+# Blender backup files
+*.blend1
+*.blend2
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# if a node toolchain is ever added
+node_modules/
