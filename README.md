@@ -52,8 +52,11 @@ sprays outward, the crack **worsens and splits siblings open**, and the water
 level drains until it's stopped. The rescue crew is one caped cat: she
 **flies off her ledge perch in arcs, hole-to-hole, and plugs each crack with
 a paw-slam** (leaving a cat-hair patch behind that ages off the glass after a
-minute or two), then flies home to resume her watch. The tank refills itself
-once the glass is whole.
+minute or two), then flies home to resume her watch. When the tank runs thirsty and the
+glass is quiet, she goes on supply runs instead: hauling water bottles from
+a rack on the ledge up to a faucet pump on the back rim and pouring them
+into the funnel — one bottle per round trip — until the level is back to
+the brim.
 
 ## Run it
 
@@ -127,9 +130,9 @@ src/game/game_4_sub.js      submarine model factory + Sub AI + delivery Crane
 src/game/game_5_game.js     game state, camera rig, input, HUD, main loop
 src/game/game_6_life.js     tank life: feeder, crew, octopus, jellies,
                            crabs, wreck + treasure, cat
-src/game/game_7_fix.js      water ripples, cracks, caped-cat flight
-                           (closes the IIFE opened in game_1 — load order
-                           matters)
+src/game/game_7_fix.js      water ripples, cracks, caped-cat flight,
+                           bottle-quest faucet pump (closes the IIFE opened
+                           in game_1 — load order matters)
 ```
 
 After editing anything in `src/`, run:
